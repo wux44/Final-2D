@@ -1,11 +1,16 @@
 using UnityEngine;
 
 // Add an enum to represent an item's rarity.
+public enum Rarity
+{
+    Common, Uncommon, Rare
+}
 
 public class Kickable : MonoBehaviour
 {
     [SerializeField] private Rigidbody2D _rigidbody;
     [SerializeField] private GameObject _explosionVfxPrefab;
+    [SerializeField] private Rarity _rarity = Rarity.Common;
     // Add a member variable to represent this item's rarity.
 
     private bool _wasKicked;
@@ -15,7 +20,7 @@ public class Kickable : MonoBehaviour
     // You don't need to code in this method :)
     private void Start ()
     {
-        _gameController = GameObject.FindFirstObjectByType<GameController>();
+        _gameController = UnityEngine.Object.FindAnyObjectByType<GameController>();
     }
 
     // ------------------------------------------------------------------------
@@ -26,6 +31,18 @@ public class Kickable : MonoBehaviour
         // Add the input force to the rigidbody to make the item fly.
 
         // Let the GameController know this object was kicked.
+
+        if (_wasKicked)
+        {
+            return;
+        }
+
+        _wasKicked = true;
+        _rigidbody.AddForce(
+            new Vector2(force.x, force.y),
+            ForceMode2D.Impulse
+        );
+        _gameController.Kicked(gameObject, _rarity);
     }
 
     // ------------------------------------------------------------------------
