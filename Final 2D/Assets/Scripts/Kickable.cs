@@ -34,7 +34,7 @@ public class Kickable : MonoBehaviour
 
         if (_wasKicked)
         {
-            return;
+            Explode();
         }
 
         _wasKicked = true;
@@ -55,7 +55,11 @@ public class Kickable : MonoBehaviour
     private void Explode()
     {
         // Create the explosion VFX.
-
+        if (_explosionVfxPrefab != null)
+        {
+            Instantiate(_explosionVfxPrefab, transform.position, Quaternion.identity);
+        }
         // Destroy this item.
+        Destroy(gameObject);
     }
 }
