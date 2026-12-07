@@ -15,7 +15,7 @@ Another problem that is not so technical is that my level design were weird indi
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-Name: Jack Chen \n
+Name: Jack Chen /n
 The bug involved I think is that when group of object are together when you kick them as a whole, everything moves but only the one that has contact with the player is counted (i think this is very confusing). Also jumping from platforms to paltform sometimes you get stuck between platforms when they are placed too close vertically, so I think the platform design should be improved. 
 
 #### Report 2
