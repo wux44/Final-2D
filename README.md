@@ -15,16 +15,20 @@ Another problem that is not so technical is that my level design were weird indi
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
+Name: Jack Chen
 The bug involved I think is that when group of object are together when you kick them as a whole, everything moves but only the one that has contact with the player is counted (i think this is very confusing). Also jumping from platforms to paltform sometimes you get stuck between platforms when they are placed too close vertically, so I think the platform design should be improved. 
 
 #### Report 2
+Name: Terry Li
 I like the icon and check box at top, it was pretty cute. But I feel the jumping motion gets stuck between some closer layers, and feels weird as sometimes it does not jump as far as my expectations. Also was not sure how the score were calculated are there any values for each type.
 
 ### Milestone 2
 #### Report 1
+Name: Nick Dong
 One small bug was that when I was jumping from bagel level to the level with beer, I would get stuck but I manage to get on the beer level by going to chocolate level on the left first then jumping to the beer layer. Experience-wise it was a pretty chill and easy game to play. It was easy to navigate. It would be a leisure, and one time game to play for me.
 
 #### Report 2
+Name: Emily Qu
 This is a timed cat game, where you try to kick as many things off the shelves as you can before time runs out. The goal was easy to understand, but I am not sure if this is a bug or not is that sometimes the jump movement was longer than my expecations making my jump movement not as usual as previous games I have played. There were one spot where I got stuck where the levels height was shorter than my cat so I was not able to jump onto the next level. 
 
 ## Open-Source Assets
